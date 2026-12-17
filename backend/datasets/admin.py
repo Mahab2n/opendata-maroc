@@ -1,3 +1,4 @@
 from django.contrib import admin
+from .models import Source, Region, Indicator, DataPoint
 
-# Register your models here.
+admin.site.register([Source, Region, Indicator, DataPoint])
